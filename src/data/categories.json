@@ -1,0 +1,27 @@
+[
+    {
+        "id":1,
+        "title":"Eau Fraîche",
+        "image":"https://cellshop.com.py/media/catalog/product/4/1/419536_1_5df5_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=616&width=616&canvas=616:616"
+    },
+    {
+        "id":2,
+        "title":"Eau de Cologne (EdC)",
+        "image":"https://cellshop.com.py/media/catalog/product/4/3/4325383_1_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=616&width=616&canvas=616:616"
+    },
+    {
+        "id":3,
+        "title":"Eau de Toilette (EdT)",
+        "image":"https://cellshop.com.py/media/catalog/product/3/5/359467_1_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=616&width=616&canvas=616:616"
+    },
+    {
+        "id":4,
+        "title":"Eau de Parfum (EdP)",
+        "image":"https://cellshop.com.py/media/catalog/product/3/2/3248171_1_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=616&width=616&canvas=616:616"
+    },
+    {
+        "id":5,
+        "title":"Parfum o Extracto",
+        "image":"https://cellshop.com.py/media/catalog/product/4/3/4346876_1_aad5_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=616&width=616&canvas=616:616"
+    }
+]
